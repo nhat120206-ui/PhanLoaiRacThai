@@ -1,0 +1,17 @@
+# Core Deep Learning & Numerical Computing
+tensorflow>=2.13.0
+keras>=2.13.0
+numpy>=1.24.0
+
+# Data Manipulation & Visualization
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Image Processing & Machine Learning Utilities
+pillow>=9.5.0
+scikit-learn>=1.2.0
+
+# Jupyter Notebook / Interactive Development
+jupyter>=1.0.0
+ipykernel>=6.22.0

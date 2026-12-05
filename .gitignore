@@ -1,0 +1,98 @@
+# ==========================================
+# 1. Dữ liệu & Mô hình đã huấn luyện (Quan trọng)
+# ==========================================
+# Bỏ qua thư mục chứa dataset (tránh đẩy hàng nghìn ảnh lên Git)
+rubbish-data/
+finaldata/
+datasets/
+data/
+input/
+train/
+val/
+test/
+
+# Bỏ qua các file trọng số mô hình (weights) dung lượng lớn
+*.h5
+*.hdf5
+*.keras
+*.pb
+*.onnx
+*.tflite
+*.pt
+*.pth
+*.pkl
+*.pickle
+saved_models/
+checkpoints/
+weights/
+logs/
+
+# ==========================================
+# 2. Jupyter Notebook & Kaggle
+# ==========================================
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+kaggle/
+.kaggle/
+
+# ==========================================
+# 3. Môi trường ảo Python (Virtual Environments)
+# ==========================================
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# ==========================================
+# 4. File biên dịch & Cache của Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==========================================
+# 5. Biến môi trường & Thông tin bảo mật
+# ==========================================
+.env
+*.env
+kaggle.json
+
+# ==========================================
+# 6. IDE & Hệ điều hành (Windows / macOS / Linux)
+# ==========================================
+# VS Code & PyCharm
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
